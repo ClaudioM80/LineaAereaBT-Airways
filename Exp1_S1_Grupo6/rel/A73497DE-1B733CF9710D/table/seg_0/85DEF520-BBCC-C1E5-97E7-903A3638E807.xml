@@ -1,0 +1,135 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="85DEF520-BBCC-C1E5-97E7-903A3638E807" name="PASAJERO">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>2C211FAF-9D33-CF23-E1B8-4DC601A1B787</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_pasajero" id="C7EE4058-29AC-594B-DAAA-450BEE64E482">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>0B26ADB6-EDC2-C610-1A7A-5F5DEB7FE176</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero_documento(pasaporte_o_cedula)" id="A8E5EAB6-FC7F-0913-5EEA-F3D524858BBA">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>66894458-AE75-6C6F-DDB3-8171BD018456</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_completo" id="A4DF41AC-CD6B-F153-3D0C-FC4C4C2A18BE">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>F8D8CB9B-B778-0EA3-FABC-22714C91B0D8</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_de_nacimiento" id="877B9CFA-B10C-20FB-ACEB-5CEC7DD4A04E">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>48EB47C3-A2DE-EA38-93C7-0BB5A7269D97</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nacionalidad" id="06168984-1484-6795-8BF8-AAAD1D5EE11D">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>C5C899B7-7987-D316-9DBE-098C5625ABA0</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono_contacto" id="9A5FCC1D-B2D4-6E8C-84A9-0B2AFA1A3F73">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>40E1C46E-0A70-239B-04E4-24576947C227</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="correo_electronico" id="B0384174-26EA-A544-539E-F06D1973409D">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>EF2C0637-34F2-E990-9154-3BB0B972CD76</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESERVA_numero_reserva" id="51C28EC5-3661-BE62-2BD2-1BAFC14789F3">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>01F5BF1E-195C-8B21-C6AF-2906050BDDCE</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="311B64A5-6B35-47BC-3E90-74B4801AC102" referredColumn="1D57BF51-7C46-AD0D-C881-F27698ED5E50"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="EE320F0F-2E7F-7ACF-06CC-9917243C4071" name="PASAJERO_PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>E2DB8491-5B56-9B4D-A1EA-7054BFB6DE9B</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C7EE4058-29AC-594B-DAAA-450BEE64E482"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C4804F42-B8EA-636D-9FDD-85D6B32041A6" name="PASAJERO_RESERVA_FK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>7829C452-A1E5-8ADA-F9A7-3946994E3A8B</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="51C28EC5-3661-BE62-2BD2-1BAFC14789F3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

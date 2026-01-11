@@ -1,0 +1,162 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="FB255489-26AB-F869-9B68-D81B76B98F6E" name="EMPLEADO">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:25:53 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="rut_empleado" id="436229E6-7A1F-331F-4052-AB9B78A2EE1E">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:26:19 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut_empleado_1" id="B9E9A87B-8023-BA67-2C64-2E7F39C41FFA">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:26:48 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_completo" id="1F4793C4-9AD2-F3EE-763C-96E4C891A975">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:27:06 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="79643275-95AA-1FB5-43F7-6F1EBF8A8B31">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:27:30 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="sueldo_base" id="3F24C1BE-E732-6C8D-998C-5F813958A77F">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:27:52 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_ingreso" id="80DD4A43-1D0A-847B-AF88-B69E14E666F4">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:28:21 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="genero" id="B8EBBCB5-FF2F-5B24-055A-359CC021229B">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:28:42 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono_movil" id="7D2DA979-7A27-2DB6-BD3A-E506EC92C15B">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:28:56 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono_contacto" id="2631FF6E-3C5A-068F-2FAC-023304535D8F">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:29:20 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_pasajero" id="B1B528AD-56B5-D9E7-B020-30DF21F6E80B">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:33:07 UTC</createdTime>
+<generatorID>E62669C3-1C96-5DB5-B506-CCBCA721F823</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<referedAttribute>0B26ADB6-EDC2-C610-1A7A-5F5DEB7FE176</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C7943343-C503-E7B8-3781-641E254FA9FF" name="EMPLEADO PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:26:29 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>436229E6-7A1F-331F-4052-AB9B78A2EE1E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

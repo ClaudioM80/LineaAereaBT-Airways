@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E2610F06-1BF4-6BAE-6BA0-8150F0752C6D" name="RESERVA">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>0928E224-3B2F-F4D8-A603-5039C6B9F771</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="numero_reserva" id="1D57BF51-7C46-AD0D-C881-F27698ED5E50">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>5D32F36D-F484-6AC6-1B16-D252201975DA</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_pasajero" id="B67E5E55-A94C-3416-25B7-32983EB2D770">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>98E1C281-7CF2-CF22-FB75-DC68E8E4030D</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rut_empleado" id="B777AAE6-3E1B-DD3D-7F8D-BD09059EF183">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>01B9A0F8-648C-6934-10D3-B6A7EF61377C</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DD2C8EB4-44FC-DD7C-4F18-4B58CE0565E8" name="RESERVA_PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>16E1C1D5-985A-1112-32D2-50B917525EC0</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1D57BF51-7C46-AD0D-C881-F27698ED5E50"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

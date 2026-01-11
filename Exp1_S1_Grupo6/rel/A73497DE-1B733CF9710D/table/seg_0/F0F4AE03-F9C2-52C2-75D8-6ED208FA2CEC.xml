@@ -1,0 +1,158 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F0F4AE03-F9C2-52C2-75D8-6ED208FA2CEC" name="EMPLEADO">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>FB255489-26AB-F869-9B68-D81B76B98F6E</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_empleado" id="1ACCA46F-06C6-6D18-7568-52C6EDF0E761">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>436229E6-7A1F-331F-4052-AB9B78A2EE1E</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rut_empleado_1" id="ABCD44B8-B394-9F0E-7603-56764E71204C">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>B9E9A87B-8023-BA67-2C64-2E7F39C41FFA</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_completo" id="50CD6AB7-CCDB-6942-7D93-4B454EEDDA16">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>1F4793C4-9AD2-F3EE-763C-96E4C891A975</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="29DA2838-D9F5-EC93-35C2-D29CB8FBB427">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>79643275-95AA-1FB5-43F7-6F1EBF8A8B31</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sueldo_base" id="100EFB95-A8AF-D2BB-3607-43E9277086CA">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>3F24C1BE-E732-6C8D-998C-5F813958A77F</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_ingreso" id="1489E355-CC27-23A5-2D91-81B1579459A6">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>80DD4A43-1D0A-847B-AF88-B69E14E666F4</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="genero" id="71DCA4D3-77E8-EB09-FB9E-F0D804009DDE">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>B8EBBCB5-FF2F-5B24-055A-359CC021229B</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono_movil" id="93DD0C03-E662-AE1D-E8A4-FAFAAE5C981A">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>7D2DA979-7A27-2DB6-BD3A-E506EC92C15B</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono_contacto" id="F5C265C6-C8D8-098D-39CA-E49BBA64D517">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>2631FF6E-3C5A-068F-2FAC-023304535D8F</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PASAJERO_id_pasajero" id="095D83C8-2180-780E-503C-6F4644076EAD">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>B1B528AD-56B5-D9E7-B020-30DF21F6E80B</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9F95FD97-46D6-E32C-7C92-CC5A3AA16EE9" referredColumn="C7EE4058-29AC-594B-DAAA-450BEE64E482"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1066748D-A9D2-5276-1462-00619787237C" name="EMPLEADO_PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>C7943343-C503-E7B8-3781-641E254FA9FF</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1ACCA46F-06C6-6D18-7568-52C6EDF0E761"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="684C2651-47E0-B096-0A6D-3DA09CE7ABA1" name="EMPLEADO_PASAJERO_FK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>E62669C3-1C96-5DB5-B506-CCBCA721F823</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="095D83C8-2180-780E-503C-6F4644076EAD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

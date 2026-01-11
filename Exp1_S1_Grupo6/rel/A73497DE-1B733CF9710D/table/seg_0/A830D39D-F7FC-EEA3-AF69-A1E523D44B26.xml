@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A830D39D-F7FC-EEA3-AF69-A1E523D44B26" name="VUELO">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>AB0CB00D-12FF-30F4-C298-C5E3EEBE54EC</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="numero_vuelo" id="25B03AD3-4956-575F-937E-39F2711A2AD9">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>5DD71CCA-BEDA-2448-D252-7FD98DCCACF1</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_despegue" id="510A590B-30BE-D46F-CA53-FF109CA5A105">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>BFF79267-2EE9-7439-685C-4C21F2604A18</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="hora_salida" id="80C69509-3111-69FA-B99A-E6E651F1E461">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>55A2EEC0-6499-DE50-6E76-CE0C02B59889</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5 CHAR</dataTypeSize>
+<ownDataTypeParameters>5 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_llegada" id="7750206C-269E-9A97-086C-AB7257B2E144">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>67C439A0-1660-700D-9285-78FFADE5E702</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESERVA_numero_reserva" id="65A2F636-F9BE-1943-3901-C72B93822E2A">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>4D275D88-2F4F-5499-0666-B358D9396D8B</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E2BF0457-154C-EAB5-3DFD-DC123138E800" referredColumn="1D57BF51-7C46-AD0D-C881-F27698ED5E50"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4F0AC52F-51A0-1BA1-15DF-B1528D3205D3" name="VUELO_PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>A0CAAEC1-CF45-80D3-315B-8DB62159EE90</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="25B03AD3-4956-575F-937E-39F2711A2AD9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A12AFA7A-4710-FB31-E907-5682124EBAC7" name="VUELO_RESERVA_FK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>387BED63-12A2-C503-31A8-0D23ABFF1C41</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="65A2F636-F9BE-1943-3901-C72B93822E2A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

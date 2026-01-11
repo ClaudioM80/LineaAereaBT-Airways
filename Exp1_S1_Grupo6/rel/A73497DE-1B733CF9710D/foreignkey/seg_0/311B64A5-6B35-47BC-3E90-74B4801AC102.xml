@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="311B64A5-6B35-47BC-3E90-74B4801AC102" containerWithKeyObject="85DEF520-BBCC-C1E5-97E7-903A3638E807" localFKIndex="C4804F42-B8EA-636D-9FDD-85D6B32041A6" name="PASAJERO_RESERVA_FK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:40:07 UTC</createdTime>
+<generatorID>7829C452-A1E5-8ADA-F9A7-3946994E3A8B</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<referredTableLongName>RESERVA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E2610F06-1BF4-6BAE-6BA0-8150F0752C6D</referredTableID>
+<keyObject>DD2C8EB4-44FC-DD7C-4F18-4B58CE0565E8</keyObject>
+<referredKeyID>DD2C8EB4-44FC-DD7C-4F18-4B58CE0565E8</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>numero_reserva</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

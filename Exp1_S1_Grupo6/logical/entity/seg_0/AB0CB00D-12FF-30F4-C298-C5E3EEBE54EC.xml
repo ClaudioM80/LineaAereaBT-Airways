@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="AB0CB00D-12FF-30F4-C298-C5E3EEBE54EC" name="VUELO">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:29:48 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="numero_vuelo" id="5DD71CCA-BEDA-2448-D252-7FD98DCCACF1">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:29:59 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_despegue" id="BFF79267-2EE9-7439-685C-4C21F2604A18">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:30:44 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="hora_salida" id="55A2EEC0-6499-DE50-6E76-CE0C02B59889">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:31:04 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5 CHAR</dataTypeSize>
+<ownDataTypeParameters>5 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_llegada" id="67C439A0-1660-700D-9285-78FFADE5E702">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:31:05 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero_reserva" id="4D275D88-2F4F-5499-0666-B358D9396D8B">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 22:34:22 UTC</createdTime>
+<generatorID>387BED63-12A2-C503-31A8-0D23ABFF1C41</generatorID>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<referedAttribute>5D32F36D-F484-6AC6-1B16-D252201975DA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A0CAAEC1-CF45-80D3-315B-8DB62159EE90" name="VUELO PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:30:23 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>5DD71CCA-BEDA-2448-D252-7FD98DCCACF1</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,68 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0928E224-3B2F-F4D8-A603-5039C6B9F771" name="RESERVA">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:32:00 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="numero_reserva" id="5D32F36D-F484-6AC6-1B16-D252201975DA">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:32:08 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_pasajero" id="98E1C281-7CF2-CF22-FB75-DC68E8E4030D">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:32:33 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut_empleado" id="01B9A0F8-648C-6934-10D3-B6A7EF61377C">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:56:51 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="16E1C1D5-985A-1112-32D2-50B917525EC0" name="RESERVA PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2026-01-11 20:32:17 UTC</createdTime>
+<ownerDesignName>Exp1_S1_Grupo6</ownerDesignName>
+<engineerTo>
+<item key="A73497DE-B00F-AE7A-22B2-1B733CF9710D" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>5D32F36D-F484-6AC6-1B16-D252201975DA</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
